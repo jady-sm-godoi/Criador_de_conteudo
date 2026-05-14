@@ -10,3 +10,5 @@ wheels/
 .venv
 .env
 videos/*
+agent_sessions.db
+.vscode/
